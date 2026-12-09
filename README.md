@@ -7,15 +7,15 @@
 **Native Windows 10/11 (x64) automation client for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 58 Modules Unlocked)** and **Automatic Gift Code / Free Code Redemption** for multi-account players.
 
-[![Website](https://img.shields.io/badge/Website-bestkingshotAutomation Tool.com-d4a843?style=for-the-badge)](https://bestkingshotAutomation Tool.com/)
-[![Free Trial](https://img.shields.io/badge/Free%20Trial-3%20Hours%20(No%20Card)-8957e5?style=for-the-badge)](https://bestkingshotAutomation Tool.com/download)
-[![Gift Codes](https://img.shields.io/badge/Free%20Codes-Auto%20Gift%20Code%20Automation Tool-e67e22?style=for-the-badge)](https://bestkingshotAutomation Tool.com/gift-code-Automation Tool)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge)](https://bestkingshotAutomation Tool.com/download)
-[![Modules](https://img.shields.io/badge/Modules-58%20Unlocked-2ea44f?style=for-the-badge)](https://bestkingshotAutomation Tool.com/#modules)
+[![Website](https://img.shields.io/badge/Website-bestkingshotbot.com-d4a843?style=for-the-badge)](https://bestkingshotbot.com/)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-3%20Hours%20(No%20Card)-8957e5?style=for-the-badge)](https://bestkingshotbot.com/download)
+[![Gift Codes](https://img.shields.io/badge/Free%20Codes-Auto%20Gift%20Code%20Automation Tool-e67e22?style=for-the-badge)](https://bestkingshotbot.com/gift-code-Automation Tool)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge)](https://bestkingshotbot.com/download)
+[![Modules](https://img.shields.io/badge/Modules-58%20Unlocked-2ea44f?style=for-the-badge)](https://bestkingshotbot.com/#modules)
 
-[Official Website](https://bestkingshotAutomation Tool.com/) · [Start Free Trial (Download v2.6)](https://bestkingshotAutomation Tool.com/download) · [Auto Gift Code Redeemer](https://bestkingshotAutomation Tool.com/gift-code-Automation Tool) · [Setup Guide](https://bestkingshotAutomation Tool.com/setup) · [Changelog](https://bestkingshotAutomation Tool.com/changelog) · [Support](https://bestkingshotAutomation Tool.com/support)
+[Official Website](https://bestkingshotbot.com/) · [Start Free Trial (Download v2.6)](https://bestkingshotbot.com/download) · [Auto Gift Code Redeemer](https://bestkingshotbot.com/gift-code-Automation Tool) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
 
-Languages: [English](https://bestkingshotAutomation Tool.com/) · [Deutsch](https://bestkingshotAutomation Tool.com/de/) · [Türkçe](https://bestkingshotAutomation Tool.com/tr/)
+Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestkingshotbot.com/de/) · [Türkçe](https://bestkingshotbot.com/tr/)
 
 </div>
 
@@ -26,10 +26,10 @@ Languages: [English](https://bestkingshotAutomation Tool.com/) · [Deutsch](http
 **Best Kingshot Automation Tool** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)**. By communicating directly without spinning up heavy Android images, it eliminates GPU usage (`0% GPU`) and keeps memory consumption under **256 MB RAM per session**, making it ideal for Automation Toolh desktop PCs and 24/7 budget Windows VPS/VDS setups.
 
 > [!TIP]
-> **Try All 58 Modules Free (3 Hours Active Time):** Download the official Windows installer (`BestKingshotAutomation Tool v2.6.exe`) at [bestkingshotAutomation Tool.com/download](https://bestkingshotAutomation Tool.com/download) — no credit card required, and the trial timer counts only while logged in. Also includes **single & bulk Kingshot Gift Code / Free Code redemption** across all accounts.
+> **Try All 58 Modules Free (3 Hours Active Time):** Download the official Windows installer (`BestKingshotAutomation Tool v2.6.exe`) at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in. Also includes **single & bulk Kingshot Gift Code / Free Code redemption** across all accounts.
 
 > [!NOTE]
-> This repository hosts official product documentation, feature guides, and interface previews. The official Windows installer (`BestKingshotAutomation Tool v2.6.exe`) is distributed exclusively via [bestkingshotAutomation Tool.com/download](https://bestkingshotAutomation Tool.com/download).
+> This repository hosts official product documentation, feature guides, and interface previews. The official Windows installer (`BestKingshotAutomation Tool v2.6.exe`) is distributed exclusively via [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
 
 ---
 
@@ -110,11 +110,11 @@ Monitor active sessions, march slots, resources, and quick actions from a unifie
 
 ## Feature Deep Dives
 
-- [**Bear Trap & Bear Hunt Automation Tool**](https://bestkingshotAutomation Tool.com/bear-trap-Automation Tool) — 33 rally controls, squad presets, hero priorities, troop ratios, and buff mode.
-- [**Auto Gather & Farm Automation Tool**](https://bestkingshotAutomation Tool.com/auto-gather-Automation Tool) — Multi-march gathering, mining, town queues, bank interest, and troop training.
-- [**Gift Code Redemption Automation Tool**](https://bestkingshotAutomation Tool.com/gift-code-Automation Tool) — Single and bulk Kingshot gift code redemption with automatic validation.
-- [**24/7 Multi-Account & VPS Guide**](https://bestkingshotAutomation Tool.com/vps-multi-account) — Run multiple accounts under 256 MB RAM with per-account SOCKS5 proxies.
-- [**Setup & Onboarding Guide**](https://bestkingshotAutomation Tool.com/setup) — Google / Facebook / FPID XML setup, clean uninstaller, and FAQ.
+- [**Bear Trap & Bear Hunt Automation Tool**](https://bestkingshotbot.com/bear-trap-Automation Tool) — 33 rally controls, squad presets, hero priorities, troop ratios, and buff mode.
+- [**Auto Gather & Farm Automation Tool**](https://bestkingshotbot.com/auto-gather-Automation Tool) — Multi-march gathering, mining, town queues, bank interest, and troop training.
+- [**Gift Code Redemption Automation Tool**](https://bestkingshotbot.com/gift-code-Automation Tool) — Single and bulk Kingshot gift code redemption with automatic validation.
+- [**24/7 Multi-Account & VPS Guide**](https://bestkingshotbot.com/vps-multi-account) — Run multiple accounts under 256 MB RAM with per-account SOCKS5 proxies.
+- [**Setup & Onboarding Guide**](https://bestkingshotbot.com/setup) — Google / Facebook / FPID XML setup, clean uninstaller, and FAQ.
 
 ---
 
@@ -129,10 +129,10 @@ Monitor active sessions, march slots, resources, and quick actions from a unifie
   - **6 Months (180 days):** €30.60 *(Save 15%)*
   - **1 Year (365 days):** €57.60 *(Save 20%)*
 
-Get started on the official site: **[https://bestkingshotAutomation Tool.com/download](https://bestkingshotAutomation Tool.com/download)**
+Get started on the official site: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)**
 
 ---
 
 ## Disclaimer
 
-Best Kingshot Automation Tool is an independent third-party Windows tool — not affiliated with, endorsed by, or connected to Kingshot or Century Games. Use of game automation software is at the user's own risk. See our [Terms of Service](https://bestkingshotAutomation Tool.com/terms) and [Privacy Policy](https://bestkingshotAutomation Tool.com/privacy) for full details.
+Best Kingshot Automation Tool is an independent third-party Windows tool — not affiliated with, endorsed by, or connected to Kingshot or Century Games. Use of game automation software is at the user's own risk. See our [Terms of Service](https://bestkingshotbot.com/terms) and [Privacy Policy](https://bestkingshotbot.com/privacy) for full details.
