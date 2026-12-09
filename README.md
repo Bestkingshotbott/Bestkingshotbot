@@ -2,7 +2,7 @@
 
 <img src="assets/og-cover.jpg" alt="Best Kingshot Bot — Native Windows Automation Client" width="100%" />
 
-# Best Kingshot Bot (v2.6) — Free Trial & 220+ task
+# Best Kingshot Bot (v2.7) — Free Trial & 250+ task
 
 **Native Windows 10/11 (x64) automation client for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 58 Modules Unlocked)** and **Automatic Gift Code / Free Code Redemption** for multi-account players.
