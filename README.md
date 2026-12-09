@@ -1,29 +1,138 @@
-# Best Kingshot Bot (v2.6) — Windows Automation Without an Emulator
+<div align="center">
 
-[![Official Website](https://img.shields.io/badge/Website-bestkingshotbot.com-f2c14e)](https://bestkingshotbot.com/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue)](https://bestkingshotbot.com/download)
-[![Emulator](https://img.shields.io/badge/Emulator-None%20Required-4ade80)](https://bestkingshotbot.com/setup)
+<img src="assets/og-cover.jpg" alt="Best Kingshot Bot — Native Windows Automation Client" width="100%" />
 
-**Best Kingshot Bot** is a native Windows desktop automation client for *Kingshot*. It communicates directly without running BlueStacks, LDPlayer, or heavy Android virtual machines during daily operation.
+# Best Kingshot Bot (v2.6) — Free Trial & 220+ task
 
-- **Official Home:** [https://bestkingshotbot.com/](https://bestkingshotbot.com/) (English · [Türkçe](https://bestkingshotbot.com/tr/) · [Deutsch](https://bestkingshotbot.com/de/))
-- **Download Page:** [https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)
-- **Setup & Onboarding Guide:** [https://bestkingshotbot.com/setup](https://bestkingshotbot.com/setup)
-- **Changelog:** [https://bestkingshotbot.com/changelog](https://bestkingshotbot.com/changelog)
+**Native Windows 10/11 (x64) automation client for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
+Includes a **3-Hour Free Trial (All 58 Modules Unlocked)** and **Automatic Gift Code / Free Code Redemption** for multi-account players.
 
-## Why Native Desktop Instead of an Emulator?
+[![Website](https://img.shields.io/badge/Website-bestkingshotbot.com-d4a843?style=for-the-badge)](https://bestkingshotbot.com/)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-3%20Hours%20(No%20Card)-8957e5?style=for-the-badge)](https://bestkingshotbot.com/download)
+[![Gift Codes](https://img.shields.io/badge/Free%20Codes-Auto%20Gift%20Code%20Bot-e67e22?style=for-the-badge)](https://bestkingshotbot.com/gift-code-bot)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge)](https://bestkingshotbot.com/download)
+[![Modules](https://img.shields.io/badge/Modules-58%20Unlocked-2ea44f?style=for-the-badge)](https://bestkingshotbot.com/#modules)
 
-- **Under 256 MB RAM per session & 0% GPU required** — runs smoothly on standard Windows 10/11 PCs and low-spec Windows VPS/VDS hosts.
-- **58 Automation Modules (220+ Tasks)** — resource gathering, building queues, troop training, Bear Hunt, Swordland, alliance help/donations, pets, gift codes, and Telegram alerts.
-- **Multi-Account & SOCKS5 Proxy Isolation** — manage accounts from one lightweight window with per-account SOCKS5 proxy support.
-- **Local-First Profile Security** — game account configs, FPID tokens, session keys, proxy credentials, and Telegram tokens remain DPAPI-encrypted locally on your Windows PC.
-- **Clean Install & Removal** — single-file `BestKingshotBot v2.6.exe` (185.4 MB) with automatic `.NET 10 Desktop Runtime` check and built-in `Uninstall.exe`.
+[Official Website](https://bestkingshotbot.com/) · [Start Free Trial (Download v2.6)](https://bestkingshotbot.com/download) · [Auto Gift Code Redeemer](https://bestkingshotbot.com/gift-code-bot) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
 
-## Quick Setup
+Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestkingshotbot.com/de/) · [Türkçe](https://bestkingshotbot.com/tr/)
 
-1. Download the Windows 10/11 x64 installer from the official [Download page](https://bestkingshotbot.com/download).
-2. Follow the 60-second account import options (built-in Google/Facebook sign-in, offline `com.cg.sdk.xml`, or Manual setup) on the [Setup Guide](https://bestkingshotbot.com/setup).
-3. Review the [Privacy Policy](https://bestkingshotbot.com/privacy) and [Terms of Service](https://bestkingshotbot.com/terms) before use.
+</div>
 
 ---
-*Disclaimer: Best Kingshot Bot is an independent third-party Windows utility and is not affiliated with or endorsed by Kingshot or Century Games.*
+
+## What Is Best Kingshot Bot?
+
+**Best Kingshot Bot** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)**. By communicating directly without spinning up heavy Android images, it eliminates GPU usage (`0% GPU`) and keeps memory consumption under **256 MB RAM per session**, making it ideal for both desktop PCs and 24/7 budget Windows VPS/VDS setups.
+
+> [!TIP]
+> **Try All 58 Modules Free (3 Hours Active Time):** Download the official Windows installer (`BestKingshotBot v2.6.exe`) at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in. Also includes **single & bulk Kingshot Gift Code / Free Code redemption** across all accounts.
+
+> [!NOTE]
+> This repository hosts official product documentation, feature guides, and interface previews. The official Windows installer (`BestKingshotBot v2.6.exe`) is distributed exclusively via [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
+
+---
+
+## Core Highlights
+
+| Feature | Details |
+| :--- | :--- |
+| **Zero Emulator Footprint** | Direct server connection — no BlueStacks, LDPlayer, or GPU overhead (`0% GPU`, `< 256 MB RAM` per session). |
+| **3-Hour Free Trial** | Test every module unlocked for 3 active hours per PC — no credit card or subscription needed. |
+| **Auto Gift Code / Free Codes** | Redeem Kingshot gift codes & free promo codes in bulk across all characters with automatic validation. |
+| **58 Modules / 250+ Auto Tasks** | City upgrades, troop training, multi-march gathering, Bear Trap rallies, Swordland, alliance help, shops & more. |
+| **Local-First DPAPI Security** | Game accounts, FPID tokens, session keys, proxy credentials, and Telegram tokens stay encrypted locally on your PC. |
+| **Per-Account SOCKS5 Proxy** | Assign isolated SOCKS5 proxies per account for clean multi-account operation 24/7. |
+| **Game-Version Guard** | Automatically pauses operations whenever Kingshot ships a protocol update until compatibility is verified. |
+| **Telegram Notifications** | Real-time status updates and event alerts sent directly to your Telegram. |
+
+---
+
+## Interface & Feature Showcase
+
+### Dashboard & Multi-Account Overview
+Monitor active sessions, march slots, resources, and quick actions from a unified dark control panel.
+
+<div align="center">
+  <img src="assets/dashboard.jpg" alt="Best Kingshot Bot Dashboard" width="92%" />
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Bear Trap &amp; Bear Hunt Automation</b><br /><br />
+      <img src="assets/bearhunt.jpg" alt="Bear Trap Rally Automation" width="100%" /><br />
+      <sub>33 Bear Trap rally controls, hero priorities, troop ratios &amp; buff mode</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>Auto Gather &amp; Resource Routing</b><br /><br />
+      <img src="assets/gather.jpg" alt="Multi-March Auto Gathering" width="100%" /><br />
+      <sub>Multi-march gathering, level filters, bank deposits &amp; resource exchanges</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Multi-Account &amp; Proxy Manager</b><br /><br />
+      <img src="assets/accounts.jpg" alt="Accounts and Proxy Setup" width="100%" /><br />
+      <sub>Per-account SOCKS5 proxy support and Google / Facebook / FPID onboarding</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>Character Upgrades &amp; Town Queues</b><br /><br />
+      <img src="assets/characters.jpg" alt="Character Management" width="100%" /><br />
+      <sub>Buildings, research, troop training, healing &amp; hero progression</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Automated Events &amp; Gift Codes</b><br /><br />
+      <img src="assets/events.jpg" alt="Automated Events" width="100%" /><br />
+      <sub>Alliance events, daily rewards, Swordland &amp; bulk gift code redemption</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>Scheduler &amp; Real-Time Logs</b><br /><br />
+      <img src="assets/calendar.jpg" alt="Task Calendar and Logs" width="100%" /><br />
+      <sub>Calendar scheduling paired with live per-account execution logs</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Click to inspect Real-Time Activity Logs screenshot</b></summary>
+<br />
+<div align="center">
+  <img src="assets/logs.jpg" alt="Real-Time Bot Logs" width="90%" />
+</div>
+</details>
+
+---
+
+## Feature Deep Dives
+
+- [**Bear Trap & Bear Hunt Bot**](https://bestkingshotbot.com/bear-trap-bot) — 33 rally controls, squad presets, hero priorities, troop ratios, and buff mode.
+- [**Auto Gather & Farm Bot**](https://bestkingshotbot.com/auto-gather-bot) — Multi-march gathering, mining, town queues, bank interest, and troop training.
+- [**Gift Code Redemption Bot**](https://bestkingshotbot.com/gift-code-bot) — Single and bulk Kingshot gift code redemption with automatic validation.
+- [**24/7 Multi-Account & VPS Guide**](https://bestkingshotbot.com/vps-multi-account) — Run multiple accounts under 256 MB RAM with per-account SOCKS5 proxies.
+- [**Setup & Onboarding Guide**](https://bestkingshotbot.com/setup) — Google / Facebook / FPID XML setup, clean uninstaller, and FAQ.
+
+---
+
+## System Requirements & Plans
+
+- **OS:** Windows 10 / Windows 11 (64-bit)
+- **Runtime:** `.NET 10 Desktop Runtime` x64 (auto-detected by the installer)
+- **Resources:** `0% GPU`, under `256 MB RAM` per active session
+- **Free Trial:** **3 hours** of active bot runtime per PC (all 58 modules unlocked; timer counts only while logged in)
+- **Calendar Plans (No Auto-Renewal, 1 PC HWID):**
+  - **1 Month (30 days):** €6.00
+  - **6 Months (180 days):** €30.60 *(Save 15%)*
+  - **1 Year (365 days):** €57.60 *(Save 20%)*
+
+Get started on the official site: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)**
+
+---
+
+## Disclaimer
+
+Best Kingshot Bot is an independent third-party Windows tool — not affiliated with, endorsed by, or connected to Kingshot or Century Games. Use of game automation software is at the user's own risk. See our [Terms of Service](https://bestkingshotbot.com/terms) and [Privacy Policy](https://bestkingshotbot.com/privacy) for full details.
