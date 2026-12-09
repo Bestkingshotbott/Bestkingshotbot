@@ -108,14 +108,6 @@ Monitor active sessions, march slots, resources, and quick actions from a unifie
 
 ---
 
-## Feature Deep Dives
-
-- [**Bear Trap & Bear Hunt Automation Tool**](https://bestkingshotbot.com/bear-trap-Automation Tool) — 33 rally controls, squad presets, hero priorities, troop ratios, and buff mode.
-- [**Auto Gather & Farm Automation Tool**](https://bestkingshotbot.com/auto-gather-Automation Tool) — Multi-march gathering, mining, town queues, bank interest, and troop training.
-- [**Gift Code Redemption Automation Tool**](https://bestkingshotbot.com/gift-code-Automation Tool) — Single and bulk Kingshot gift code redemption with automatic validation.
-- [**24/7 Multi-Account & VPS Guide**](https://bestkingshotbot.com/vps-multi-account) — Run multiple accounts under 256 MB RAM with per-account SOCKS5 proxies.
-- [**Setup & Onboarding Guide**](https://bestkingshotbot.com/setup) — Google / Facebook / FPID XML setup, clean uninstaller, and FAQ.
-
 ---
 
 ## System Requirements & Plans
