@@ -2,7 +2,7 @@
 
 <img src="assets/og-cover.jpg" alt="Best Kingshot Automation Tool — Native Windows Automation Client" width="100%" />
 
-# Best Kingshot Automation Tool (v2.6) — Free Trial & 220+ task
+# Best Kingshot Automation Tool (v2.8) — Free Trial & 220+ task
 
 **Native Windows 10/11 (x64) automation client for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 58 Modules Unlocked)** and **Automatic Gift Code / Free Code Redemption** for multi-account players.
@@ -13,7 +13,7 @@ Includes a **3-Hour Free Trial (All 58 Modules Unlocked)** and **Automatic Gift 
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge)](https://bestkingshotbot.com/download)
 [![Modules](https://img.shields.io/badge/Modules-58%20Unlocked-2ea44f?style=for-the-badge)](https://bestkingshotbot.com/#modules)
 
-[Official Website](https://bestkingshotbot.com/) · [Start Free Trial (Download v2.6)](https://bestkingshotbot.com/download) · [Auto Gift Code Redeemer](https://bestkingshotbot.com/gift-code-bot) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
+[Official Website](https://bestkingshotbot.com/) · [Start Free Trial (Download v2.8)](https://bestkingshotbot.com/download) · [Auto Gift Code Redeemer](https://bestkingshotbot.com/gift-code-bot) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
 
 Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestkingshotbot.com/de/) · [Türkçe](https://bestkingshotbot.com/tr/)
 
@@ -26,10 +26,10 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 **Best Kingshot Bot** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)**. By communicating directly without spinning up heavy Android images, it eliminates GPU usage (`0% GPU`) and keeps memory consumption under **256 MB RAM per session**, making it ideal for both desktop PCs and 24/7 budget Windows VPS/VDS setups.
 
 > [!TIP]
-> **Try All 58 Modules Free (3 Hours Active Time):** Download the official Windows installer (`BestKingshotBot v2.6.exe`) at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in. Also includes **single & bulk Kingshot Gift Code / Free Code redemption** across all accounts.
+> **Try All 58 Modules Free (3 Hours Active Time):** Download the official Windows installer (`BestKingshotBot v2.8.exe`) at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in. Also includes **single & bulk Kingshot Gift Code / Free Code redemption** across all accounts.
 
 > [!NOTE]
-> This repository hosts official product documentation, feature guides, and interface previews. The official Windows installer (`BestKingshotBot v2.6.exe`) is distributed exclusively via [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
+> This repository hosts official product documentation, feature guides, and interface previews. The official Windows installer (`BestKingshotBot v2.8.exe`) is distributed exclusively via [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
 
 ---
 
