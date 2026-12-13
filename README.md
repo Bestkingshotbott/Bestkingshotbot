@@ -105,10 +105,6 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 - **Runtime:** `.NET 10 Desktop Runtime` x64 (auto-detected by the installer)
 - **Resources:** `0% GPU`, under `256 MB RAM` per active session
 - **Free Trial:** **3 hours** of active runtime per PC (all 83 modules unlocked; timer counts only while logged in)
-- **Calendar Plans (No Auto-Renewal, 1 PC HWID):**
-  - **1 Month (30 days):** €6.00
-  - **6 Months (180 days):** €30.60 *(Save 15%)*
-  - **1 Year (365 days):** €57.60 *(Save 20%)*
 
 Official Download: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)** · YouTube: **[youtube.com/@bestkingshotbot](https://www.youtube.com/@bestkingshotbot)**
 
