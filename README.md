@@ -2,7 +2,7 @@
 
 <img src="https://bestkingshotbot.com/img/dashboard-obsidian.webp?v=2" alt="Best Kingshot Bot — Obsidian Gold Windows Dashboard" width="100%" />
 
-# Best Kingshot Bot (v2.9) — Windows App &amp; 3-Hour Free Trial
+# Kingshot Bot (v2.9) — Windows App &amp; 3-Hour Free Trial
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 83 Modules Unlocked)**, **One-Click Gift Code Auto-Redemption**, and **Multi-Account Support** under 256 MB RAM.
@@ -21,9 +21,9 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 
 ---
 
-## What Is Best Kingshot Bot?
+## What Is Kingshot Bot?
 
-**Best Kingshot Bot** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)** via a direct headless protocol. By removing Android emulators, it keeps GPU usage at `0% GPU` and memory under **256 MB RAM per session** — ideal for standard PCs and 24/7 Windows VPS/VDS hosts.
+**Kingshot Bot** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)** via a direct headless protocol. By removing Android emulators, it keeps GPU usage at `0% GPU` and memory under **256 MB RAM per session** — ideal for standard PCs and 24/7 Windows VPS/VDS hosts.
 
 > [!TIP]
 > **Try All 83 Modules Free (3 Hours Active Time):** Download `Bestkingshotbot v2.8.exe` at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in.
